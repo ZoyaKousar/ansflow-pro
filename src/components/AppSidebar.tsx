@@ -1,10 +1,11 @@
 import { Link, useRouterState, useNavigate } from "@tanstack/react-router";
 import {
   LayoutDashboard, Users, ShoppingCart, BookOpen, FileText, CreditCard,
-  Settings as SettingsIcon, Snowflake, LogOut,
+  Settings as SettingsIcon, LogOut,
 } from "lucide-react";
 import { useAuth } from "@/lib/auth";
 import { cn } from "@/lib/utils";
+import { BrandLogo } from "@/components/BrandLogo";
 
 const items = [
   { to: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
@@ -23,14 +24,11 @@ export function AppSidebar() {
 
   return (
     <aside className="hidden w-64 shrink-0 flex-col bg-sidebar text-sidebar-foreground md:flex">
-      <div className="flex items-center gap-3 px-5 py-5 border-b border-sidebar-border">
-        <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-sidebar-primary text-sidebar-primary-foreground">
-          <Snowflake className="h-5 w-5" strokeWidth={2.4} />
-        </div>
-        <div className="leading-tight">
-          <p className="text-sm font-semibold">Ans Climax</p>
-          <p className="text-xs text-sidebar-foreground/70">Home Appliances</p>
-        </div>
+      <div className="px-4 py-5 border-b border-sidebar-border">
+        <BrandLogo variant="dark" showTagline={false} />
+        <p className="mt-2 pl-1 text-[0.62rem] uppercase tracking-[0.18em] text-sidebar-foreground/60">
+          Home Appliance Experts
+        </p>
       </div>
 
       <nav className="flex-1 space-y-1 px-3 py-4">
