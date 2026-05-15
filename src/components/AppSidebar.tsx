@@ -25,8 +25,7 @@ export function AppSidebar() {
   return (
     <aside className="hidden w-64 shrink-0 flex-col bg-sidebar text-sidebar-foreground md:flex">
       <div className="px-5 py-6 border-b border-sidebar-border">
-        <div className="flex items-baseline gap-2 leading-none">
-          <span className="font-serif italic text-sm text-sidebar-foreground/80">Ans</span>
+        <div className="leading-none">
           <span className="font-serif tracking-[0.14em] text-2xl font-bold text-sidebar-foreground">
             CLIMAX
           </span>
