@@ -5,7 +5,7 @@ import {
 } from "lucide-react";
 import { useAuth } from "@/lib/auth";
 import { cn } from "@/lib/utils";
-import { BrandLogo } from "@/components/BrandLogo";
+
 
 const items = [
   { to: "/dashboard", label: "Dashboard", icon: LayoutDashboard },
@@ -24,9 +24,14 @@ export function AppSidebar() {
 
   return (
     <aside className="hidden w-64 shrink-0 flex-col bg-sidebar text-sidebar-foreground md:flex">
-      <div className="px-4 py-5 border-b border-sidebar-border">
-        <BrandLogo variant="dark" showTagline={false} />
-        <p className="mt-2 pl-1 text-[0.62rem] uppercase tracking-[0.18em] text-sidebar-foreground/60">
+      <div className="px-5 py-6 border-b border-sidebar-border">
+        <div className="flex items-baseline gap-2 leading-none">
+          <span className="font-serif italic text-sm text-sidebar-foreground/80">Ans</span>
+          <span className="font-serif tracking-[0.14em] text-2xl font-bold text-sidebar-foreground">
+            CLIMAX
+          </span>
+        </div>
+        <p className="mt-2 text-[0.6rem] uppercase tracking-[0.22em] text-sidebar-foreground/60">
           Home Appliance Experts
         </p>
       </div>
