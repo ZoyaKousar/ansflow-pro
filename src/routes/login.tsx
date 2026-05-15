@@ -1,6 +1,7 @@
 import { createFileRoute, useNavigate } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
-import { Snowflake, Lock, User as UserIcon, Loader2 } from "lucide-react";
+import { Lock, User as UserIcon, Loader2 } from "lucide-react";
+import { BrandLogo } from "@/components/BrandLogo";
 import { useAuth } from "@/lib/auth";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -39,13 +40,10 @@ function LoginPage() {
   return (
     <main className="gradient-login flex min-h-screen items-center justify-center px-4 py-12">
       <div className="w-full max-w-md animate-fade-up">
-        <div className="mb-8 text-center">
-          <div className="mx-auto mb-4 flex h-16 w-16 items-center justify-center rounded-2xl gradient-brand shadow-elegant">
-            <Snowflake className="h-8 w-8 text-white" strokeWidth={2.2} />
+        <div className="mb-8 flex flex-col items-center text-center">
+          <div className="mb-4 rounded-2xl bg-card px-6 py-4 shadow-elegant border border-border/60">
+            <BrandLogo />
           </div>
-          <h1 className="text-2xl font-bold tracking-tight text-foreground">
-            Ans Climax <span className="text-primary">Home Appliances</span>
-          </h1>
           <p className="mt-1 text-sm text-muted-foreground">Ledger · Billing · Customer Management</p>
         </div>
 
