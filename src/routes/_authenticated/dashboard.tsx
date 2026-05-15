@@ -3,6 +3,7 @@ import { Users, ShoppingCart, IndianRupee, AlertCircle, ArrowUpRight } from "luc
 import { useDB, formatINR, partyName } from "@/lib/store";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
+import { BrandLogo } from "@/components/BrandLogo";
 
 export const Route = createFileRoute("/_authenticated/dashboard")({
   component: DashboardPage,
