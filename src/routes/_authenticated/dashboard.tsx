@@ -43,6 +43,18 @@ function DashboardPage() {
 
   return (
     <div className="space-y-6">
+      <div className="relative overflow-hidden rounded-2xl border border-border/60 bg-gradient-to-br from-[#F5EFE6] via-card to-[#EFE3D2] p-6 shadow-elegant">
+        <div className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-[#6B2B1F]/5 blur-2xl" />
+        <div className="absolute -bottom-12 -left-8 h-44 w-44 rounded-full bg-[#C0392B]/5 blur-2xl" />
+        <div className="relative flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+          <BrandLogo size="lg" />
+          <div className="text-sm text-muted-foreground sm:text-right">
+            <p className="font-medium text-foreground">Welcome back</p>
+            <p>Your business at a glance</p>
+          </div>
+        </div>
+      </div>
+
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         <StatCard title="Total Parties" value={String(db.parties.length)} icon={Users} accent="bg-primary" trend="+2 this month" />
         <StatCard title="Total Orders" value={String(db.orders.length)} icon={ShoppingCart} accent="bg-accent" trend="+4 this week" />
