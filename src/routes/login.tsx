@@ -41,10 +41,10 @@ function LoginPage() {
     <main className="gradient-login flex min-h-screen items-center justify-center px-4 py-12">
       <div className="w-full max-w-md animate-fade-up">
         <div className="mb-8 flex flex-col items-center text-center">
-          <div className="mb-4 rounded-2xl bg-card px-6 py-4 shadow-elegant border border-border/60">
-            <BrandLogo />
+          <div className="mb-4 rounded-2xl bg-gradient-to-br from-[#F5EFE6] to-[#EFE3D2] px-7 py-5 shadow-elegant border border-[#E2D5C2]">
+            <BrandLogo size="lg" />
           </div>
-          <p className="mt-1 text-sm text-muted-foreground">Ledger · Billing · Customer Management</p>
+          <p className="mt-2 text-sm text-muted-foreground">Ledger · Billing · Customer Management</p>
         </div>
 
         <div className="rounded-2xl border border-border/60 bg-card p-8 shadow-elegant">
